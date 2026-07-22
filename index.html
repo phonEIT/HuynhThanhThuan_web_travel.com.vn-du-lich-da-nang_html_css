@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="web-script.js" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Travel website</title>
+  </head>
+  <body class="body">
+    <header class="header">
+      <div class="header_container">
+        <a href="#" class="header_logo">
+          <img
+            src="https://travel.com.vn/api/image-proxy?url=https%3A%2F%2Fs3.hcm-1.cloud.cmctelecom.vn%2Fstatic%2Flogos%2Fvtv-logo-small.png%3Fts%3D1784563568903&w=336&q=86&fallback=logo"
+            alt=""
+            class="img_logo"
+          />
+        </a>
+        <form action="" class="header_search">
+          <i class="fa-solid fa-magnifying-glass logo_input_search"></i>
+          <input
+            type="text"
+            name=""
+            id=""
+            class="header_input_search"
+            placeholder="Tìm Kiếm"
+          />
+        </form>
+
+        <!-- menubar -->
+        <nav class="nav">
+          <ul class="nav_list">
+            <li class="nav_item">Tour trọn gói</li>
+            <li class="nav_item">Vé máy bay</li>
+            <li class="nav_item">Khách sạn</li>
+            <li class="nav_item">Combo du lịch</li>
+            <li class="nav_item">Dịch vụ cộng thêm</li>
+            <li class="nav_item">VND</li>
+            <li class="nav_item">Tp.Hồ chí minh</li>
+            <li class="nav_item">
+              <a class="btn btn_login" href="">
+                <i class="fa-solid fa-circle-user logo_btn_login"></i>Đăng
+                nhập</a
+              >
+            </li>
+            <li class="nav_item">
+              <i class="fa-solid fa-cart-arrow-down"></i>
+            </li>
+            <li class="nav_item">|||</li>
+          </ul>
+        </nav>
+        <div class="header_actions"></div>
+      </div>
+    </header>
+    <main class="main_content">
+      <section class="hero_banner">
+        <img
+          src="	https://s3.hcm-1.cloud.cmctelecom.vn/static/banner-departure/tour-file-departure-domestic.png"
+          alt=""
+          class="banner_img"
+        />
+        <div class="hero_banner_nav">
+          <a href="">Du lịch</a>
+          /<a href="">Trong nước</a>/
+          <a href="" style="color: rgb(255, 230, 0)">Đàng nẵng</a>
+        </div>
+        <div class="hero_banner_contents">
+          <h1>Đà Nẵng</h1>
+          <p>
+            Đặt tour du lịch Đà Nẵng giá "hời" của Vietravel tham quan các địa
+            điểm nổi tiếng: cố đô Huế, phố cổ Hội An, thánh địa Mỹ Sơn,,... với
+            lịch trình MỚI & HOT | Tham khảo ngay!
+          </p>
+        </div>
+      </section>
+
+      <div class="main_items">
+        <div class="fille_left_bar">
+          <div class="bar_top">
+            <i class="fa-solid fa-sliders"></i>
+            <h3>Bộ lọc</h3>
+            <button type="reset">Đặt lại</button>
+          </div>
+
+          <!-- Item 1: ESG & LEI Switch -->
+          <div class="filter-item">
+            <div class="filter-toggle-label">
+              <div class="toggle-label">
+                <i class="fa-solid fa-building-flag"></i>
+                <span>ESG & LEI</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" />
+                <span class="slider round"></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Item 2: Điểm đến -->
+          <div class="filter-item">
+            <label class="item-title">Điểm đến</label>
+            <div class="custom-select">
+              <select>
+                <option value="">Chọn điểm đến</option>
+                <option value="danang">Đà Nẵng</option>
+                <option value="hanoi">Hà Nội</option>
+              </select>
+              <i class="fa-solid fa-chevron-down select-icon"></i>
+            </div>
+          </div>
+
+          <!-- Item 3: Điểm tham quan -->
+          <div class="filter-item">
+            <label class="item-title">Điểm tham quan</label>
+            <div class="custom-select">
+              <select>
+                <option value="">Chọn điểm tham quan</option>
+              </select>
+              <i class="fa-solid fa-chevron-down select-icon"></i>
+            </div>
+          </div>
+
+          <!-- Item 4: Dòng tour (Đang đóng) -->
+          <div class="filter-item">
+            <div class="accordion-header">
+              <span class="item-title">Dòng tour</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="accordion-content">
+              <label class="checkbox-label">
+                <input type="checkbox" />
+                <span class="checkmark"></span>
+                <span>Máy bay (26)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" />
+                <span class="checkmark"></span>
+                <span>Xe (10)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Item 5: Phương tiện (Đang mở) -->
+          <div class="filter-item">
+            <div class="accordion-header">
+              <span class="item-title">Phương tiện</span>
+              <i class="fa-solid fa-chevron-up"></i>
+            </div>
+            <div class="accordion-content">
+              <label class="checkbox-label">
+                <input type="checkbox" />
+                <span class="checkmark"></span>
+                <span>Máy bay (26)</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" />
+                <span class="checkmark"></span>
+                <span>Xe (10)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-item">
+            <div class="accordion-header">
+              <span class="item-title">Ngân sách</span>
+              <i class="fa-solid fa-chevron-up"></i>
+            </div>
+            <div class="accordion-content">
+              <div class="range-slider">
+                <input
+                  type="range"
+                  min="2890000"
+                  max="88990000"
+                  value="2890000"
+                />
+              </div>
+              <div class="price-values">
+                <span>2.890.000</span>
+                <span>88.990.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="filer_right_items">
+          <div class="items_top">
+            <div class="search_bar_flag">
+              <i class="fa-solid fa-flag"></i>
+            </div>
+            <div class="search_bar">
+              <small>Loại</small>
+              <h1>Tất cả</h1>
+            </div>
+            <span class="bar_jamb"></span>
+            <div class="search_bar">
+              <small>Điểm khởi hành</small>
+              <h1>Tất cả</h1>
+            </div>
+            <span class="bar_jamb"></span>
+            <div class="search_bar">
+              <small>Điểm đến</small>
+              <h1>Đà nẵng</h1>
+            </div>
+            <span class="bar_jamb"></span>
+            <div class="search_bar">
+              <small>Ngày đi</small>
+              <h1>20 thg7, 2026</h1>
+            </div>
+            <div class="search_bar">
+              <form action="" class="header_search search_bar_color_new">
+                <i class="fa-solid fa-magnifying-glass logo_input_search"></i>
+                <input
+                  type="text"
+                  name=""
+                  id=""
+                  class="header_input_search"
+                  placeholder="Tìm Kiếm"
+                />
+              </form>
+            </div>
+          </div>
+          <div class="items_center">
+            <div class="result_bar">
+              <div class="result_count">
+                Kết quả: <span>36 chương trình tour</span>
+              </div>
+
+              <div class="result_filter">
+                <span class="sort_label">Sắp xếp theo:</span>
+
+                <div class="sort_select">
+                  <select>
+                    <option value="date">Ngày khởi hành gần nhất</option>
+                    <option value="price-asc">Giá từ thấp đến cao</option>
+                    <option value="price-desc">Giá từ cao đến thấp</option>
+                  </select>
+                </div>
+                <span class="divider"></span>
+
+                <div class="view_mode">
+                  <button class="view_btn active" title="Dạng lưới">
+                    <i class="fa-solid fa-border-all"></i>
+                  </button>
+                  <button class="view_btn" title="Dạng danh sách">
+                    <i class="fa-solid fa-bars"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="separate"></span>
+          <div class="items_bottom">
+            <div class="items_location">
+              <img src="img/tour1.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+            <div class="items_location">
+              <img src="img/tour2.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+            <div class="items_location">
+              <img src="img/tour3.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+            <div class="items_location">
+              <img src="img/tour1.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+            <div class="items_location">
+              <img src="img/tour2.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+            <div class="items_location">
+              <img src="img/tour3.webp" alt="Tour Đà Nẵng" />
+              <h3 class="standard">Tiêu chuẩn</h3>
+              <a class="standard_icon"
+                ><i class="fa-solid fa-eye"></i>Xem nhanh</a
+              >
+              <p class="standard_adv">
+                ESG: <span>85</span>| LEI: <span>74</span>
+              </p>
+              <div class="card_body">
+                <h3>Đà Nẵng - Bà Nà Hills</h3>
+                <p class="price">Giá từ: 5.990.000đ</p>
+                <p class="look_detail">Xem chi tiết</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer_logo">
+        <img
+          src="https://travel.com.vn/api/image-proxy?url=https%3A%2F%2Fs3.hcm-1.cloud.cmctelecom.vn%2Fstatic%2Flogos%2Fvtv-logo-small.png%3Fts%3D1784563568903&w=336&q=86&fallback=logo"
+          alt="Vietravel Logo"
+        />
+      </div>
+
+      <div class="footer_content">
+        <div class="footer_col">
+          <h4 class="col_title">Công ty Cổ phần Du Lịch Vietravel</h4>
+          <ul class="contact_list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>190 Pasteur, Phường Xuân Hoà, TP.HCM</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:info@vietravel.com">info@vietravel.com</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-globe"></i>
+              <span>Theo dõi chúng tôi trên:</span>
+            </li>
+          </ul>
+          <div class="social_icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-messenger"></i></a>
+          </div>
+          <button class="btn_contact">
+            <i class="fa-solid fa-phone"></i> <span>0901123125</span>
+          </button>
+          <span class="contact_us">Gọi Tổng đài miễn phí 24/24 </span>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="col_title uppercase">THÔNG TIN</h4>
+          <ul class="footer_links">
+            <li><a href="#">Về chúng tôi</a></li>
+            <li><a href="#">Khảo sát tỷ lệ đạt visa</a></li>
+            <li><a href="#">Tạp chí du lịch</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="col_title uppercase">ĐIỀU KIỆN - ĐIỀU KHOẢN</h4>
+          <ul class="footer_links">
+            <li><a href="#">Chính sách riêng tư</a></li>
+            <li><a href="#">Thỏa thuận sử dụng</a></li>
+            <li><a href="#">Chính sách bảo vệ dữ liệu cá nhân</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4 class="col_title uppercase">CHỨNG NHẬN</h4>
+          <div class="cert_badges">
+            <img
+              src="img/bo-cong-thuong.png"
+              alt="Đã thông báo Bộ Công Thương"
+            />
+            <img src="img/dmca.png" alt="DMCA Protected" />
+          </div>
+
+          <h4 class="col_title uppercase margin_top">CHẤP NHẬN THANH TOÁN</h4>
+          <div class="payment_badges">
+            <img src="img/visa.png" alt="Visa" />
+            <img src="img/master-card.png" alt="MasterCard" />
+            <img src="img/vn-pay.png" alt="vnpay" />
+            <img src="img/momo.png" alt="momo" />
+            <img src="img/jcb.png" alt="jcb" />
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
